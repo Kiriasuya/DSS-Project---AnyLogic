@@ -192,7 +192,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796463375951</Id>
 					<Name><![CDATA[numCounters]]></Name>
-					<X>680</X><Y>1050</Y>
+					<X>670</X><Y>970</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -216,7 +216,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796468177963</Id>
 					<Name><![CDATA[arrivalRate]]></Name>
-					<X>680</X><Y>1130</Y>
+					<X>670</X><Y>1050</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -240,7 +240,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796468210533</Id>
 					<Name><![CDATA[staffPerCounter]]></Name>
-					<X>680</X><Y>1090</Y>
+					<X>670</X><Y>1010</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -264,7 +264,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796468285526</Id>
 					<Name><![CDATA[extraStaff]]></Name>
-					<X>680</X><Y>1170</Y>
+					<X>670</X><Y>1090</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -288,7 +288,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796468305943</Id>
 					<Name><![CDATA[selectionRule]]></Name>
-					<X>680</X><Y>1210</Y>
+					<X>670</X><Y>1130</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -312,7 +312,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796468334541</Id>
 					<Name><![CDATA[minService]]></Name>
-					<X>680</X><Y>1250</Y>
+					<X>670</X><Y>1170</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -336,7 +336,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796468357166</Id>
 					<Name><![CDATA[modeService]]></Name>
-					<X>680</X><Y>1290</Y>
+					<X>670</X><Y>1210</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -360,7 +360,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796468397344</Id>
 					<Name><![CDATA[maxService]]></Name>
-					<X>680</X><Y>1330</Y>
+					<X>670</X><Y>1250</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -384,7 +384,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796468412556</Id>
 					<Name><![CDATA[minPatience]]></Name>
-					<X>680</X><Y>1370</Y>
+					<X>670</X><Y>1290</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -408,7 +408,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796468434375</Id>
 					<Name><![CDATA[maxPatience]]></Name>
-					<X>680</X><Y>1410</Y>
+					<X>670</X><Y>1330</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -432,7 +432,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796468452521</Id>
 					<Name><![CDATA[meanServiceTime]]></Name>
-					<X>680</X><Y>1450</Y>
+					<X>670</X><Y>1370</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -456,7 +456,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796468472081</Id>
 					<Name><![CDATA[verificationMode]]></Name>
-					<X>680</X><Y>1490</Y>
+					<X>670</X><Y>1410</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -480,7 +480,7 @@ rebuildSystem();]]></StartupCode>
 				<Variable Class="Parameter">
 					<Id>1796804714827</Id>
 					<Name><![CDATA[scenarioId]]></Name>
-					<X>680</X><Y>1540</Y>
+					<X>670</X><Y>1460</Y>
 					<Label><X>10</X><Y>-10</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -754,7 +754,7 @@ return totalArrived == transit + totalQueue() + numInService() + totalServed + t
 					<ReturnType><![CDATA[double]]></ReturnType>
 					<Id>1796720538353</Id>
 					<Name><![CDATA[rebuildSystem]]></Name>
-					<X>280</X><Y>1640</Y>
+					<X>670</X><Y>1550</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -788,7 +788,7 @@ for (Counter c : counters) {
 					<ReturnType><![CDATA[double]]></ReturnType>
 					<Id>1796804790396</Id>
 					<Name><![CDATA[saveResult]]></Name>
-					<X>280</X><Y>1680</Y>
+					<X>670</X><Y>1590</Y>
 					<Label><X>10</X><Y>0</Y></Label>
 					<PublicFlag>false</PublicFlag>
 					<PresentationFlag>true</PresentationFlag>
@@ -2091,7 +2091,7 @@ for (Counter c : counters) {
 						<DefaultValueCode><![CDATA[0]]></DefaultValueCode>
 						<Orientation>HORIZONTAL</Orientation>
 						<MinValue><![CDATA[0.2]]></MinValue>
-						<MaxValue><![CDATA[3]]></MaxValue>
+						<MaxValue><![CDATA[3.1]]></MaxValue>
 						<Step><![CDATA[0.1]]></Step>
 						<LinkTo>true</LinkTo>
 						<Link>arrivalRate</Link>
